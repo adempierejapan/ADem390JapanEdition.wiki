@@ -64,7 +64,10 @@ https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-s
 
 ここでコマンドを実行します。  
 （emailのところは、自分のemailを入力してください。）  
-`　ssh-keygen -t rsa -b 4096 -C "your_email@example.com"  `  
+
+```
+　ssh-keygen -t rsa -b 4096 -C "your_email@example.com"  
+```  
 
 次にファイル名を聞かれるので入力します。  
 私は、「github_maeda」を入力しました。  
@@ -114,8 +117,7 @@ Add SSH keyボタンで登録します。
 以下のような内容を入力してください。  
 XXXXの部分は、自分の設定にあうように入力してください。  
 
-
-`
+```
 Host XXXX1
   User git
   Port 22
@@ -123,7 +125,7 @@ Host XXXX1
   IdentityFile XXXX2
   TCPKeepAlive yes
   IdentitiesOnly yes
-`
+```
 
 XXXX1  
 　この設定の名前です。  
@@ -136,7 +138,7 @@ XXXX2
 
 私の設定は、以下のようになりました。  
 
-`
+```
 Host github_maeda  
   User git  
   Port 22  
@@ -144,7 +146,8 @@ Host github_maeda
   IdentityFile C:\Users\maeda\.ssh\github_maeda  
   TCPKeepAlive yes  
   IdentitiesOnly yes  
-`
+```
+
 ### 4. 接続テスト
 ここまでで、SSHの設定は完了しました。  
 接続できるかチェックしてみましょう。  
@@ -154,7 +157,9 @@ https://help.github.com/articles/testing-your-ssh-connection/
 スタートメニューから、「Git Bash」を起動します。  
 コマンドを実行します。  
 
-`ssh -T XXXX@github.com`  
+```
+ssh -T XXXX@github.com
+```  
 
 　※XXXXの部分は、設定ファイルで入力した設定名を入力します。  
 　私の場合は、「ssh -T github_maeda@github.com」と入力しました。  
@@ -162,8 +167,10 @@ https://help.github.com/articles/testing-your-ssh-connection/
 警告が1度出ますが、yesを入力すると接続テストが実行されます。  
 以下のようなメッセージが出れば、接続成功です。  
 
-`Hi username! You've successfully authenticated, but GitHub does not`
-`provide shell access.`
+```
+Hi username! You've successfully authenticated, but GitHub does not
+provide shell access.
+```
 
 これで、Windowsエクスプローラ上で、右クリックして、  
 TortoiseGitのコマンドメニューから、Git操作がおこなえると思います。

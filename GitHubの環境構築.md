@@ -136,14 +136,15 @@ XXXX2
 
 私の設定は、以下のようになりました。  
 
-`Host github_maeda`
-  `User git`
-  `Port 22`
-  `HostName github.com`
-  `IdentityFile C:\Users\maeda\.ssh\github_maeda`
-  `TCPKeepAlive yes`
-  `IdentitiesOnly yes`
-
+`
+Host github_maeda  
+  User git  
+  Port 22  
+  HostName github.com  
+  IdentityFile C:\Users\maeda\.ssh\github_maeda  
+  TCPKeepAlive yes  
+  IdentitiesOnly yes  
+`
 ### 4. 接続テスト
 ここまでで、SSHの設定は完了しました。  
 接続できるかチェックしてみましょう。  

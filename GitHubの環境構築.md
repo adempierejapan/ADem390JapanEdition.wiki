@@ -174,3 +174,29 @@ provide shell access.
 
 これで、Windowsエクスプローラ上で、右クリックして、  
 TortoiseGitのコマンドメニューから、Git操作がおこなえると思います。
+
+### 5. Tortoise GitからクローンするURL
+Windowsエクスプローラ上で、右クリックすると、Tortoise Gitのクローンメニューが表示されます。  
+これを選択すると、CloneのURLを入力しなければいけませんが、そのURLは以下のように記述できます。  
+
+例えば、本リポジトリのクローンは、以下のようなURLになります。
+
+```
+ssh://XXXX1:/adempierejapan/ADem390JapanEdition
+```
+
+XXXX1は、SSHの設定名を記述します。  
+私は、設定名を「github_maeda」としているので、以下のようなURLでアクセスできました。  
+
+```
+ssh://github_maeda:/adempierejapan/ADem390JapanEdition
+```
+
+ちなみに、Wikiの場合は、以下でアクセスできます。
+
+```
+ssh://github_maeda:/adempierejapan/ADem390JapanEdition.wiki
+```
+
+※Tortoise Gitは、Puttyではなく、OpenSSHを使用する設定にしておかなければいけません。  
+　TortoiseGit=>Settings=>NetworkのSSHのEXEをGitBashのものに設定しておきます。

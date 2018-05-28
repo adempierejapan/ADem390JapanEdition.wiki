@@ -158,11 +158,11 @@ https://help.github.com/articles/testing-your-ssh-connection/
 コマンドを実行します。  
 
 ```
-ssh -T XXXX@github.com
+ssh -T XXXX
 ```  
 
 　※XXXXの部分は、設定ファイルで入力した設定名を入力します。  
-　私の場合は、「ssh -T github_maeda@github.com」と入力しました。  
+　私の場合は、「ssh -T github_maeda」と入力しました。  
 　
 警告が1度出ますが、yesを入力すると接続テストが実行されます。  
 以下のようなメッセージが出れば、接続成功です。  

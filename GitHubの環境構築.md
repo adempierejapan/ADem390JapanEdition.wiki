@@ -29,9 +29,10 @@ https://github.com/NorihiroMaeda
 「Git For Windows」をインストールします。  
 「Git For Windows」は、Windows上でGitのコマンドを実行できるツールです。  
 
-「Git For Windows インストール」などでググれば、たくさんでてきますのでインストールしてみてください。  
-個人的には、こちらのサイトがまとまっていると思います。  
-https://utano.jp/entry/2016/07/git-for-windows-install/
+「Git For Windows インストール」は、こちらにまとめていますので、  
+こちらを参考にしてみてください。  
+
+[Git For Windowsのインストール](https://github.com/adempierejapan/ADem390JapanEdition/wiki/Git-For-Windows-%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
 
 　気をつけることは、インストールの途中で以下の選択についてです。  
   * Use Git from Git Bash only  

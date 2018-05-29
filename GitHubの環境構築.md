@@ -14,7 +14,7 @@ GitのCloneやCommit,Pushなどいろいろ実行できるツールです。
 ※このDocumentは2018年5月現在の内容です。
 
 ## GitHubアカウントの作成
-これは、ユーザ名、メアド、パスワードがあれば、簡単に登録できます。
+これは、ユーザ名、メアド、パスワードがあれば、簡単に登録できます。  
 詳細は、ググルなどして登録してみてください。  
 https://github.com/
 
@@ -108,7 +108,13 @@ Add SSH keyボタンで登録します。
 　ex.  
 　　私の場合は、ユーザディレクトリ「C:\Users\Maeda」に、「.ssh」ディレクトリを作成しました。  
 　　「.」ではじまるディレクトリが作成できない場合があるので、  
-　　その場合はコマンドプロンプトから、「mkdir .ssh」を実行するといいです。  
+　　その場合はコマンドプロンプトから、
+
+```
+mkdir .ssh
+```
+
+を実行するといいです。  
 
 ### 2. さらに、「config」ファイルを作成します。  
 　さきほど作成した「.ssh」ディレクトリに、「config」という名前でファイルを作成します。  
@@ -174,3 +180,29 @@ provide shell access.
 
 これで、Windowsエクスプローラ上で、右クリックして、  
 TortoiseGitのコマンドメニューから、Git操作がおこなえると思います。
+
+### 5. Tortoise GitからクローンするURL
+Windowsエクスプローラ上で、右クリックすると、Tortoise Gitのクローンメニューが表示されます。  
+これを選択すると、CloneのURLを入力しなければいけませんが、そのURLは以下のように記述できます。  
+
+例えば、本リポジトリのクローンは、以下のようなURLになります。
+
+```
+ssh://XXXX1:/adempierejapan/ADem390JapanEdition
+```
+
+XXXX1は、SSHの設定名を記述します。  
+私は、設定名を「github_maeda」としているので、以下のようなURLでアクセスできました。  
+
+```
+ssh://github_maeda:/adempierejapan/ADem390JapanEdition
+```
+
+ちなみに、Wikiの場合は、以下でアクセスできます。
+
+```
+ssh://github_maeda:/adempierejapan/ADem390JapanEdition.wiki
+```
+
+※Tortoise Gitは、Puttyではなく、OpenSSHを使用する設定にしておかなければいけません。  
+　TortoiseGit=>Settings=>NetworkのSSHのEXEをGitBashのものに設定しておきます。

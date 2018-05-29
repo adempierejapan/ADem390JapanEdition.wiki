@@ -6,8 +6,9 @@
 こちらのサイトから、ダウンロードが可能です。  
 https://gitforwindows.org/
 
-2018年5月28日 現在時点での最新は、2.17.0のバージョンです。
-![inst1](https://github.com/adempierejapan/ADem390JapanEdition/wiki/images/gitenv/gitfowwindows_dl.png)
+2018年5月28日 現在時点での最新は、2.17.0のバージョンです。  
+
+<img src="https://github.com/adempierejapan/ADem390JapanEdition/wiki/images/gitenv/gitfowwindows_dl.png" width="748" height="564" alt="gitbashdl">
 
 ## 2.インストールの実行
 ダウンロードした「Git-2.17.0-64-bit.exe」のファイルを実行します。
@@ -94,6 +95,8 @@ Finishボタンをクリックします。
 スタートメニューから、Git => GitBash をクリックします。  
 Windowsのコマンドプロンプトに似た画面が起動されます。  
 ここで、Gitのコマンドを実行できるようになります。  
+
+![gitbashimage](https://github.com/adempierejapan/ADem390JapanEdition/wiki/images/gitenv/GitBash.png)
 
 基本的には、TortoiseGitのメニューからGitを使いますので  
 あまり、この画面を使うことはありませんが、  

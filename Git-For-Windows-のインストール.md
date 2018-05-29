@@ -19,11 +19,11 @@ https://gitforwindows.org/
 ![instimage2](images/gitenv/GitWinInstall_02.png)
 Nextボタンをクリックします。
 
-
+  
 ![instimage3](images/gitenv/GitWinInstall_03.png)
 Nextボタンをクリックします。
-
-
+  
+  
 ![instimage4](images/gitenv/GitWinInstall_04.png)
 Nextボタンをクリックします。
 

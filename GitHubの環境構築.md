@@ -182,6 +182,12 @@ provide shell access.
 これで、Windowsエクスプローラ上で、右クリックして、  
 TortoiseGitのコマンドメニューから、Git操作がおこなえると思います。
 
+うまく接続できない場合は、以下のページを参考にしてみてください。  
+https://help.github.com/articles/error-permission-denied-publickey/
+
+設定ファイルがきちんと記述されているか、キーの作成方法を失敗していないかなど、
+もう一度、確認してみてください。
+
 ### 5. Tortoise GitからクローンするURL
 Windowsエクスプローラ上で、右クリックすると、Tortoise Gitのクローンメニューが表示されます。  
 これを選択すると、CloneのURLを入力しなければいけませんが、そのURLは以下のように記述できます。  

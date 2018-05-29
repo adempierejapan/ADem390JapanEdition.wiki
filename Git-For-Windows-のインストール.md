@@ -12,12 +12,12 @@ https://gitforwindows.org/
 ## 2.インストールの実行
 ダウンロードした「Git-2.17.0-64-bit.exe」のファイルを実行します。
 
-![instimage1](../images/gitenv/GitWinInstall_01.png)
+![instimage1](images/gitenv/GitWinInstall_01.png)
 ライセンスに同意して、Nextボタンをクリックします。
 
-![instimage2](../images/gitenv/GitWinInstall_02.png)
+![instimage2](images/gitenv/GitWinInstall_02.png)
 Nextボタンをクリックします。
 
-![instimage3](../images/gitenv/GitWinInstall_03.png)
+![instimage3](images/gitenv/GitWinInstall_03.png)
 
-![instimage4](../images/gitenv/GitWinInstall_04.png)
+![instimage4](images/gitenv/GitWinInstall_04.png)

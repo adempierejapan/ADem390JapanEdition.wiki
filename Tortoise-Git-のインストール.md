@@ -7,14 +7,14 @@
 https://tortoisegit.org/download/
 
 2018年5月30日 現在時点での安定バージョン（stable)は、2.6.0のバージョンです。  
-また、日本語化したい場合は、上記ページの下のほうにあるLanguagePackもダウンロードしておきます。
 
-![dlimage1](https://github.com/adempierejapan/ADem390JapanEdition/wiki/images/gitenv/TortoiseGitIDL.png)
+<img src="https://github.com/adempierejapan/ADem390JapanEdition/wiki/images/gitenv/TortoiseGitIDL.png" width="772" height="600" alt="tortoisedl">
 
 ---
 
 また、日本語化したい場合は、上記ページの下のほうにあるLanguagePackもダウンロードしておきます。
-![dlimage2](https://github.com/adempierejapan/ADem390JapanEdition/wiki/images/gitenv/TortoiseGitIDL2.png)
+
+<img src="https://github.com/adempierejapan/ADem390JapanEdition/wiki/images/gitenv/TortoiseGitIDL2.png" width="772" height="600" alt="tortoisedl2">
 
 
 ## 2.インストールの実行
@@ -112,3 +112,15 @@ Nextボタンをクリックします。
 
 ---  
 
+## 4.SSH設定の確認
+SSHに、OpenSSLが使用されているか確認します。   
+Windowsエクスプローラ上を右クリックして、TortoiseGit => Settings をクリックします。
+
+設定画面の左側で、Networkを選択します。  
+
+![instimage1](https://github.com/adempierejapan/ADem390JapanEdition/wiki/images/gitenv/TortoiseGitInstallSettings.png)
+
+右側の「SSH」のところで、GitBashの「ssh.exe」が設定されていることを確認します。   
+（この設定で、OpenSSLが使用されます。）  
+
+---

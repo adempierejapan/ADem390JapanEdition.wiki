@@ -4,9 +4,20 @@
 
 ## 1.ダウンロード
 こちらのサイトから、ダウンロードが可能です。  
-https://tortoisegit.org/
+https://tortoisegit.org/download/
 
 2018年5月30日 現在時点での安定バージョン（stable)は、2.6.0のバージョンです。  
+また、日本語化したい場合は、上記ページの下のほうにあるLanguagePackもダウンロードしておきます。
+
+![instimage1](https://github.com/adempierejapan/ADem390JapanEdition/wiki/images/gitenv/TortoiseGitIDL
+.png)
+
+---
+
+また、日本語化したい場合は、上記ページの下のほうにあるLanguagePackもダウンロードしておきます。
+![instimage1](https://github.com/adempierejapan/ADem390JapanEdition/wiki/images/gitenv/TortoiseGitIDL
+2.png)
+
 
 ## 2.インストールの実行
 ダウンロードした「TortoiseGit-2.6.0.0-64bit.msi」のファイルを実行します。  

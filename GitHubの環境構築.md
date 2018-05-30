@@ -66,11 +66,14 @@ https://help.github.com/articles/connecting-to-github-with-ssh/
 https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/　  
 
 先ほどインストールしたGitBashを起動します。  
-スタートメニューから、「Git Bash」をクリックすると起動できます。  
+スタートメニューから、Git => Git Bash をクリックすると起動できます。  
 
-☆画像をいれる  
+![gitbashimage](https://github.com/adempierejapan/ADem390JapanEdition/wiki/images/gitenv/GitBash.png)
 
-ここでコマンドを実行します。  
+必要があれば、「cd」コマンドで作業ディレクトリを移動してください。  
+（このあとのコマンドで、作業ディレクトリに、鍵が作成されます。）  
+
+ここで、次のコマンドを実行します。  
 （emailのところは、自分のemailを入力してください。）  
 
 ```

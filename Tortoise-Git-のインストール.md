@@ -1,7 +1,6 @@
 # Tortoise Git のインストール
 「Tortoise Git」をインストールします。  
-「Tortoise Git」は、Windowsエクスプローラ上で右クリックして、  
-Git操作ができるツールです。  
+「Tortoise Git」は、Windowsエクスプローラ上で右クリックして、Git操作ができるツールです。  
 
 ## 1.ダウンロード
 こちらのサイトから、ダウンロードが可能です。  
@@ -15,19 +14,20 @@ https://tortoisegit.org/
 
 ![instimage1](https://github.com/adempierejapan/ADem390JapanEdition/wiki/images/gitenv/TortoiseGitInstall_01.png)
 
-ライセンスに同意して、Nextボタンをクリックします。
+Nextボタンをクリックします。
 
 ---
 
 ![instimage2](https://github.com/adempierejapan/ADem390JapanEdition/wiki/images/gitenv/TortoiseGitInstall_02.png)
 
-Nextボタンをクリックします。  
+ライセンスに同意して、Nextボタンをクリックします。
 
 ----
   
 ![instimage3](https://github.com/adempierejapan/ADem390JapanEdition/wiki/images/gitenv/TortoiseGitInstall_03.png)
 
-Nextボタンをクリックします。
+OpenSSHのほうを選択して、Nextボタンをクリックします。  
+（後でも変更できます。）
 
 ---  
   
@@ -39,19 +39,19 @@ Nextボタンをクリックします。
 
 ![instimage5](https://github.com/adempierejapan/ADem390JapanEdition/wiki/images/gitenv/TortoiseGitInstall_05.png)
 
-Nextボタンをクリックします。
+Installボタンをクリックします。
 
 ---
 
 ![instimage6](https://github.com/adempierejapan/ADem390JapanEdition/wiki/images/gitenv/TortoiseGitInstall_06.png)
 
-Nextボタンをクリックします。
+処理が終わるまで待ちます。
 
 ---
 
 ![instimage7](https://github.com/adempierejapan/ADem390JapanEdition/wiki/images/gitenv/TortoiseGitInstall_07.png)
 
-Nextボタンをクリックします。
+Finishボタンをクリックします。
 
 ---
 
@@ -69,18 +69,37 @@ Nextボタンをクリックします。
 
 ![instimage10](https://github.com/adempierejapan/ADem390JapanEdition/wiki/images/gitenv/TortoiseGitInstall_10.png)
 
-Installボタンをクリックします。
+Nextボタンをクリックします。
 
 ---
 
 ![instimage11](https://github.com/adempierejapan/ADem390JapanEdition/wiki/images/gitenv/TortoiseGitInstall_11.png)
 
-処理が終わるまで待ちます。
+コミット時に使用されるNameとEmailを入力して、Nextボタンをクリックします。
 
 ---
 
 ![instimage12](https://github.com/adempierejapan/ADem390JapanEdition/wiki/images/gitenv/TortoiseGitInstall_12.png)
 
-Finishボタンをクリックします。
+完了ボタンをクリックします。
 
 ---
+
+## 3.Language Pack のインストールの実行
+ダウンロードした「TortoiseGit-LanguagePack-2.6.0.0-64bit-ja.msi」のファイルを実行します。  
+(64ビットの場合）
+
+---
+
+![instimage13](https://github.com/adempierejapan/ADem390JapanEdition/wiki/images/gitenv/TortoiseGitInstall_13.png)
+
+Nextボタンをクリックします。
+
+----
+  
+![instimage14](https://github.com/adempierejapan/ADem390JapanEdition/wiki/images/gitenv/TortoiseGitInstall_14.png)
+
+「configure TortoiseGit to use this language」を選択して、Finishボタンをクリックします。  
+
+---  
+
